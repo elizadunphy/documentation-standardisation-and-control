@@ -1,64 +1,179 @@
 # Documentation Standardisation and Control
 
-An integrated operational documentation framework demonstrating how standardised templates, governance tracking, controlled procedures and automated document generation can support effective operational coordination.
+An integrated operational coordination solution designed to improve administrative efficiency, standardise working practices, strengthen document control and provide management with greater visibility of departmental activities.
+
+The project demonstrates how existing office applications, structured processes, reporting and targeted automation can support the effective day-to-day running of an operational team.
 
 All operational records are simulated. No institutional or confidential data is used.
 
-## 🎯 Business Objective
+## 🎯 Business Problem
 
-- Reduce repetitive administration.
-- Improve consistency across operational documentation.
-- Strengthen document control and accountability.
-- Improve visibility of deadlines, actions and outstanding documentation.
-- Make documents easier to locate, review and maintain.
+Operational teams are often responsible for coordinating multiple activities, preparing documentation, organising meetings, monitoring deadlines and maintaining administrative procedures.
 
-The solution is sector-neutral and designed for a small operational team.
+Without a consistent approach, departments may experience:
+
+- Repetitive administrative work.
+- Inconsistent document formats and working practices.
+- Difficulty locating current or approved documents.
+- Limited visibility of outstanding tasks and deadlines.
+- Unclear ownership and accountability.
+- Reliance on individual staff knowledge.
+- Difficulties with staff handovers and operational continuity.
+
+These challenges can increase administrative workload and make it more difficult for managers to monitor departmental activities.
+
+## 💡 Proposed Solution
+
+The project establishes a structured operational documentation framework that brings together standardised templates, governance tracking, documented procedures and management reporting.
+
+| Business Challenge | Proposed Solution |
+|---|---|
+| Inconsistent document preparation | Standardised Word and PowerPoint templates |
+| Repetitive correspondence | Reusable email templates |
+| Difficulty coordinating multiple meetings | Centralised Governance Tracker |
+| Limited management visibility | Executive Dashboard |
+| Outstanding tasks and deadlines | Action tracking and overdue indicators |
+| Difficulty locating documentation | Structured folders and unique document identifiers |
+| Inconsistent working practices | Standard Operating Procedures and work instructions |
+| Unclear document ownership and approval status | Document register and version control |
+| Reliance on individual staff knowledge | User guides and documented procedures |
+| Repetitive document generation | Python-based document generation |
+
+The solution is sector-neutral and designed to be adaptable to different departmental and operational environments.
 
 ## 📂 Project Deliverables
 
-| Workstream | Contents |
+The project comprises three complementary workstreams.
+
+### 1. Meeting Documentation and Governance Tracking
+
+[View Meeting Documentation](meeting-documentation/)
+
+A structured approach to meeting coordination, from initial scheduling through document preparation, action monitoring and archiving.
+
+Deliverables include:
+
+- Excel Governance Tracker.
+- Executive Dashboard.
+- Governance Tracker User Guide.
+- Standardised agenda and minutes templates.
+- Five reusable email templates.
+- Documentation for 14 simulated meetings across seven committees.
+- Python-based meeting document generation.
+
+Unique meeting identifiers connect tracker records to their corresponding documentation. Action identifiers support traceability between meeting minutes and the Action Tracker.
+
+### 2. General Documentation
+
+[View General Documentation](general-documentation/)
+
+A consistent approach to preparing departmental reports and management presentations.
+
+Deliverables include:
+
+- Standardised Word report template.
+- Standardised PowerPoint presentation template.
+- Completed departmental operations report.
+- Corresponding management presentation.
+
+The completed examples demonstrate how operational information can be communicated consistently to management and stakeholders.
+
+These examples use a separate simulated dataset.
+
+### 3. SOP Management and Document Control
+
+[View SOP Management](sop-management/)
+
+A structured framework for documenting, maintaining and controlling operational procedures.
+
+Deliverables include:
+
+- Standard Operating Procedure template.
+- Work Instruction template.
+- Three draft Standard Operating Procedures.
+- Seventeen supporting work instructions.
+- SOP Register.
+- SOP Management Guidelines.
+
+The procedures cover:
+
+- Meeting Coordination.
+- Procurement and Purchasing.
+- Event Coordination.
+
+The register supports document identification, ownership, version control, approval status and review arrangements.
+
+## 📊 Management Visibility and Reporting
+
+The Executive Dashboard provides a consolidated overview of recorded meeting, action and documentation statuses.
+
+Management can review:
+
+- Scheduled and completed meetings.
+- Agenda preparation and approval status.
+- Outstanding meeting packs.
+- Minutes approval status.
+- Overdue documentation.
+- Outstanding and completed actions.
+
+The dashboard uses Excel formulas to summarise information recorded in the underlying tracker.
+
+The demonstration reporting date is 30 April 2026.
+
+The integrated Governance Tracker builds upon an earlier standalone Governance Coordination Tracker project, extending its application to a wider operational documentation framework.
+
+## 🔄 Operational Workflow
+
+The meeting coordination workstream demonstrates the following process:
+
+1. Register and schedule a meeting.
+2. Identify preparation deadlines and responsibilities.
+3. Prepare documentation using standardised templates.
+4. Coordinate meeting communications.
+5. Update documentation statuses in the tracker.
+6. Record meeting decisions and assign actions.
+7. Monitor deadlines and outstanding activities.
+8. Finalise and archive meeting documentation.
+
+Supporting user guides, SOPs and work instructions provide guidance for staff carrying out these activities.
+
+## ⚙️ Technology and Process Improvement
+
+The project demonstrates how commonly available office applications can be used to support structured operational processes without introducing unnecessary technical complexity.
+
+Microsoft Excel provides tracking, monitoring and management reporting.
+
+Microsoft Word and PowerPoint support consistent document preparation and communication.
+
+Reusable email templates support routine meeting correspondence.
+
+Python demonstrates the potential to reduce repetitive document preparation through repeatable document generation from structured tracker data.
+
+The folder structure is designed to be compatible in principle with a SharePoint document library, subject to organisational requirements.
+
+## 📈 Expected Business Benefits
+
+| Benefit | Value to the Department |
 |---|---|
-| [Meeting Documentation](meeting-documentation/) | Excel Governance Tracker, Executive Dashboard, user guide, agenda and minutes templates, reusable email templates and documentation for 14 simulated meetings across seven committees. |
-| [General Documentation](general-documentation/) | Standardised Word report and PowerPoint templates, with a completed departmental operations report and corresponding presentation. |
-| [SOP Management](sop-management/) | SOP and work instruction templates, three draft SOPs, 17 work instructions, document register and management guidelines. |
+| Administrative efficiency | Reduced repetitive document preparation |
+| Consistency | Standardised documentation and working practices |
+| Management visibility | Clearer overview of deadlines and outstanding activities |
+| Accountability | Identifiable task and document ownership |
+| Document control | Structured storage, version control and review arrangements |
+| Operational continuity | Improved support for staff handovers and knowledge transfer |
+| Scalability | Reusable templates and procedures that can be adapted to additional activities |
+| Process improvement | Identification of opportunities for further automation |
 
-## 📊 Governance Tracking and Reporting
+These are anticipated benefits. No measured efficiency improvements or live deployment outcomes are claimed.
 
-The integrated Governance Tracker builds upon an earlier standalone Governance Coordination Tracker project.
+## 🚀 Getting Started
 
-The workbook monitors:
-
-- Meeting schedules and preparation deadlines.
-- Agenda, meeting pack and minutes statuses.
-- Outstanding and overdue documentation.
-- Action ownership, deadlines and completion.
-- Overall operational performance through an Executive Dashboard.
-
-Unique meeting IDs connect tracker records to their corresponding documents and emails. Action IDs are assigned within the tracker and referenced in meeting minutes.
-
-The dashboard uses Excel formulas to summarise recorded statuses, with a demonstration reporting date of 30 April 2026.
-
-## 📋 SOP and Document Control
-
-Standard Operating Procedures (SOPs) describe overall operational processes, while work instructions provide task-level guidance.
-
-The three operational processes covered are:
-
-- Meeting Coordination
-- Procurement and Purchasing
-- Event Coordination
-
-The document register supports document identification, ownership, version control, approval status and review arrangements.
-
-Draft procedures require human review and approval before operational use.
-
-## ⚙️ Automation and Integration
-
-Python is used to demonstrate repeatable generation of meeting documentation from structured tracker data.
-
-The repository structure is designed to be compatible in principle with a SharePoint document library.
-
-No live SharePoint, Outlook or automated approval integration has been implemented. Email drafts require manual review and circulation.
+1. Open the Governance Tracker User Guide in the meeting-documentation folder.
+2. Open Governance_Tracker.xlsx in Microsoft Excel.
+3. Review the Executive Dashboard, Master Tracker and Action Tracker.
+4. Explore the corresponding meeting documentation and reusable templates.
+5. Review the SOP Management Guidelines and SOP Register.
+6. Explore the completed departmental report and presentation.
 
 ## 🛠️ Tools and Technologies
 
@@ -69,44 +184,29 @@ No live SharePoint, Outlook or automated approval integration has been implement
 - Reusable email templates (.eml)
 - GitHub
 
-## 🚀 Getting Started
-
-1. Open `meeting-documentation/Governance_Tracker_User_Guide.docx` in Microsoft Word.
-2. Open `meeting-documentation/Governance_Tracker.xlsx` in Microsoft Excel.
-3. Review the Executive Dashboard, Master Tracker and Action Tracker.
-4. Explore the corresponding meeting folders and document templates.
-5. Review the SOP Management Guidelines and SOP Register.
-6. Explore the completed operational report and presentation.
-
-The general documentation examples use a separate simulated dataset.
-
-## 💼 Demonstrated Skills
+## 💼 Demonstrated Professional Skills
 
 - Programme and operational coordination
 - Business process improvement
-- Governance tracking and reporting
+- Meeting and action management
 - Document management and control
 - SOP and work instruction development
-- KPI reporting and dashboard design
+- Management reporting
+- KPI monitoring and dashboard development
 - Microsoft Office template development
-- Python-based document generation
+- Process automation
 
-## 📈 Expected Business Benefits
+## 🔍 Scope and Limitations
 
-- Reduced repetitive administrative work.
-- Improved consistency and document accessibility.
-- Clearer ownership and accountability.
-- Improved visibility of outstanding tasks and deadlines.
-- More structured operational processes.
-- Greater continuity through documented procedures.
-
-## 🔍 Validation and Limitations
-
-This project is a functional portfolio prototype using simulated operational records.
+This project is an operational portfolio prototype using simulated records.
 
 The dashboard reflects recorded statuses and does not independently verify physical file existence.
 
-The procedures are illustrative and are not approved organisational policies. Independent end-user testing, live Microsoft 365 integration and measured operational efficiency improvements are outside the scope of this project.
+The procedures are illustrative and require organisational review and approval before operational use.
+
+No live SharePoint, Outlook or automated approval integration has been implemented. Email drafts require manual review and circulation.
+
+Independent end-user testing and measurement of operational efficiency improvements are outside the scope of this project.
 
 ---
 
