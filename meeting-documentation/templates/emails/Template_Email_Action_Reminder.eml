@@ -1,0 +1,20 @@
+Subject: [Action ID] - Outstanding Action Reminder
+X-Unsent: 1
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear [Action owner],
+
+This is a reminder regarding the following outstanding action:
+
+Meeting reference: [Meeting ID]
+Action reference: [Action ID]
+Action: [Description]
+Due date: [Date]
+
+Please provide an update on the current status and advise of any issues affec=
+ting completion.
+
+Kind regards,
+[Name]
