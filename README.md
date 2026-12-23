@@ -1,8 +1,10 @@
-# Documentation Standardisation and Control
+# Governance, Documentation & Operational Control
 
-An integrated operational coordination solution designed to improve administrative efficiency, standardise working practices, strengthen document control and provide management with greater visibility of departmental activities.
+I developed this project to demonstrate how a department can coordinate committee meetings, manage governance activities, maintain consistent documentation and monitor outstanding actions and deadlines.
 
-The project demonstrates how existing office applications, structured processes, reporting and targeted automation can support the effective day-to-day running of an operational team.
+The project brings together an Excel-based governance tracker, an executive dashboard, standardised templates, departmental reporting, standard operating procedures and automated document generation.
+
+It explores how commonly available office applications and practical automation can support day-to-day operations, improve consistency and reduce repetitive administrative work.
 
 All operational records are simulated. No institutional or confidential data is used.
 
@@ -45,7 +47,7 @@ The solution is sector-neutral and designed to be adaptable to different departm
 
 The project comprises three complementary workstreams.
 
-### 1. Meeting Documentation and Governance Tracking
+### 1. Governance Tracking and Committee Coordination
 
 [View Meeting Documentation](meeting-documentation/)
 
@@ -63,7 +65,7 @@ Deliverables include:
 
 Unique meeting identifiers connect tracker records to their corresponding documentation. Action identifiers support traceability between meeting minutes and the Action Tracker.
 
-### 2. General Documentation
+### 2. Departmental Reporting and Presentation Templates
 
 [View General Documentation](general-documentation/)
 
@@ -186,12 +188,13 @@ These are anticipated benefits. No measured efficiency improvements or live depl
 
 ## 💼 Demonstrated Professional Skills
 
+- Governance and committee coordination
 - Programme and operational coordination
+- Executive support and management reporting
+- Meeting coordination and action tracking
 - Business process improvement
-- Meeting and action management
-- Document management and control
+- Document management and version control
 - SOP and work instruction development
-- Management reporting
 - KPI monitoring and dashboard development
 - Microsoft Office template development
 - Process automation
